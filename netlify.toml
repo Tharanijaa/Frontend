@@ -1,0 +1,4 @@
+[build]
+  base = "frontend"        # set this to the folder name where package.json is
+  publish = "dist"
+  command = "npm run build"
